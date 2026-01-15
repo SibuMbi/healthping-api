@@ -1,0 +1,12 @@
+# HealthPing API
+
+A simple FastAPI backend that provides basic heart health tips.
+
+## Tech Stack
+- Python
+- FastAPI
+- Docker
+
+## Run Locally
+```bash
+uvicorn app.main:app --reload
